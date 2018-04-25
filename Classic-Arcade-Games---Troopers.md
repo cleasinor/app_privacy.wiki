@@ -19,7 +19,7 @@ You can also control which social websites you wish to share or upload.
  
 **Third party accounts**
 
-Classic Arcade Games - Troopers does not store any other third part service passwords. Your account information is not disclosed to Video Player and you are free to cancel any of your social networking website connections with Classic Arcade Games - Troopers at any time.
+Classic Arcade Games - Troopers does not store any other third part service passwords. Your account information is not disclosed to Classic Arcade Games - Troopers and you are free to cancel any of your social networking website connections with Classic Arcade Games - Troopers at any time.
 
 **Enforcement**
 
